@@ -1,0 +1,97 @@
+.container-flex{
+    display: flex;
+}
+.container-grid{
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 1fr 3fr 1fr;
+    grid-template-rows: 2fr 3fr 1fr;
+    /* gap 20px*/
+    column-gap: 20px;
+    row-gap: 20px;
+    
+}
+.container-grid-3{
+    margin-top: 100px;
+}
+
+.container {
+    margin-top: 100px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 kolom dengan lebar sama */
+  gap: 10px; /* jarak antar grid */
+}
+
+.item {
+  background: lightblue;
+  padding: 20px;
+  text-align: center;
+  border: 1px solid blue;
+}
+
+.bg-red{
+    background-color: red;
+}
+.bg-yellow{
+    background-color: yellow;
+}
+.bg-green{
+    background-color: green;
+}
+.bg-orange{
+    background-color: orange;
+}
+
+
+.wrap-3{
+    display: grid;
+    margin-top: 100px;
+    grid-template-columns: repeat(2,1fr);
+    gap: 20px;
+    border: 3px solid black;
+    border-radius: 5px;
+}
+.shell{
+    background-color: blueviolet;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid black;
+    
+}
+.hero{
+    background: blue;
+    padding: 20px;
+    grid-row: span 2;
+    text-align: center;
+    display: grid;
+    place-items: center;
+    border: 1px solid black;
+}
+.footer{
+    background: yellowgreen;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid black;
+}
+
+.a{
+    background: aqua;
+    padding: 20px;
+    grid-row: span 2;
+    display: grid;
+    place-items: center;
+    border: 1px solid black;
+    
+    
+}
+.b{
+    background-color: yellow;
+    padding: 20px;
+    border: 1px solid black;
+}
+.c{
+    background-color: red;
+    padding: 20px;
+    grid-column: 2;
+    border: 1px solid black;
+}
